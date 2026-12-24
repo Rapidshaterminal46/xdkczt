@@ -1,0 +1,71 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.template
+.venv/
+venv/
+
+# Python caches, packaging, tests, and coverage
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# JavaScript dependencies and package-manager caches
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+
+# Build artifacts and source maps
+build/
+dist/
+out/
+.next/
+.vite/
+data/frontend-build/
+*.map
+
+# Runtime databases and journals
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Generated market and replay data
+data/runtime/
+data/replay/
+data/research/
+
+# Logs, caches, and temporary files
+*.log
+logs/
+outputs/
+.cache/
+tmp/
+temp/
+*.tmp
+*.swp
+
+# Local editor and operating-system metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Independent upstream-based migration workspace
+dsh-trading-sol/
+
+# Independent TradingAgents installation
+/TradingAgents/

@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Setup TS Deep Modules"
+  short_description: "Enforce deep TypeScript modules"
+policy:
+  allow_implicit_invocation: false

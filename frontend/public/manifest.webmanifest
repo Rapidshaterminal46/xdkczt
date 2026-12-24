@@ -1,0 +1,19 @@
+{
+  "name": "SOL Paper Trader",
+  "short_name": "SOL Paper",
+  "description": "本地SOLUSDT模拟交易助手",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07100f",
+  "theme_color": "#07100f",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
